@@ -3,16 +3,16 @@
 ! Homepage: https://github.com/stonerl/doh-list
 ! License: https://github.com/stonerl/doh-list/blob/master/LICENSE
 ! Forked from: https://github.com/MohamedElashri/doh-list
-! Last modified: 2026-11-28 05:51:32
+! Last modified: 2026-12-05 05:37:51
 #
 # Domains of DoH services:
 #
+8.8.8.8
 8888.google
 abel.waringer-atg.de
 ada.openbld.net
 adblock.krctech.dev
 adblock.mydns.network
-addns1.m-it.ro
 adfree.usableprivacy.net
 adfreedns.top
 adguard.meddy94.de
@@ -36,6 +36,7 @@ ca02.dns4me.net
 child-noads.joindns4.eu
 child.joindns4.eu
 chuncheon.dnsovertor.cc
+clean.dnsforge.de
 cloudflare-dns.com
 common.dot.dns.yandex.net
 ctif.hagezi.org
@@ -47,11 +48,12 @@ dns.adguard-dns.com
 dns.alidns.com
 dns.anon.no
 dns.applewebkit.dev
+dns.aquilenet.fr
 dns.asterimoon.com
 dns.bebasid.com
 dns.belnet.be
+dns.bezmezhau.com
 dns.bitservices.io
-dns.blokada.org
 dns.bmwhocking.com
 dns.brembeck.cloud
 dns.busold.ws
@@ -62,6 +64,8 @@ dns.chenu.ch
 dns.christerwaren.fi
 dns.chunghwamc.com
 dns.comss.one
+dns.conversoempire.tech
+dns.cooldns.one
 dns.cynthialabs.net
 dns.d94.xyz
 dns.datenquark.de
@@ -77,6 +81,7 @@ dns.ekinao.com
 dns.elemental.software
 dns.envs.net
 dns.faked.org
+dns.fancyorg.at
 dns.farshidhakimy.de
 dns.floriantinney.de
 dns.furrix.zone
@@ -100,7 +105,6 @@ dns.marasov.id
 dns.marbledfennec.net
 dns.mateo.ovh
 dns.mayx.eu.org
-dns.mh4ckt3mh4ckt1c4s.xyz
 dns.mzjtechnology.com
 dns.neeb.it
 dns.nextdns.io
@@ -124,7 +128,6 @@ dns.seia.io
 dns.silen.org
 dns.simplylinux.ch
 dns.skrep.eu
-dns.sktr.com.tr
 dns.slinkyman.net
 dns.smartguard.io
 dns.startupstack.tech
@@ -132,6 +135,7 @@ dns.stirringphoto.com
 dns.surfsharkdns.com
 dns.switch.ch
 dns.telekom.de
+dns.theazizi.ir
 dns.tipsy.coffee
 dns.tls-data.de
 dns.unx.io
@@ -150,6 +154,7 @@ dns9.quad9.net
 dnsdoh.art
 dnsforge.de
 dnslow.me
+dnsnl.alekberg.net
 dnspub.restena.lu
 dnsvps.familiamv.net
 dog.dns.qwer.pw
@@ -161,6 +166,7 @@ doh.aaaab3n.moe
 doh.angry.im
 doh.applied-privacy.net
 doh.beauty
+doh.best
 doh.buzz
 doh.cleanbrowsing.org
 doh.disconnect.app
@@ -170,10 +176,12 @@ doh.domreg.lt
 doh.familyshield.opendns.com
 doh.ffmuc.net
 doh.futa.gg
+doh.haus
 doh.la.ahadns.net
 doh.lacontrevoie.fr
 doh.li
 doh.libredns.gr
+doh.lv
 doh.mmmalia.com
 doh.niyawe.de
 doh.nl.ahadns.net
@@ -187,6 +195,7 @@ doh.tiarap.org
 doh.umbrella.com
 doth.huque.com
 dukun.de
+dyne.org
 family.adguard-dns.com
 family.canadianshield.cira.ca
 family.cloudflare-dns.com
@@ -198,11 +207,13 @@ frd4wvnobp.cloudflare-gateway.com
 freedns.controld.com
 freedom.mydns.network
 gb-lon-w-p-2.nashkan.net
+github.com
+hard.dnsforge.de
 helios.plan9-dns.com
-hnsdoh.com
 ibksturm.synology.me
 ibuki.cgnat.net
 ie01.dns4me.net
+imaal.byu.edu
 internetsehat.bebasid.com
 japan.dnsovertor.cc
 jp.tiar.app
@@ -235,6 +246,7 @@ public.ns.nwps.fi
 regiopolis.cloud
 resolver.dnsprivacy.org.uk
 resolver.sunet.se
+rethinkdns.com
 rfree1.blue-shield.at
 rfree2.blue-shield.at
 ric.openbld.net
@@ -257,16 +269,14 @@ uk01.dns4me.net
 unfiltered.adguard-dns.com
 unfiltered.joindns4.eu
 us-chi-w-p-1.nashkan.net
-us-jac-w-f-1.nashkan.net
-us-jac-w-p-1.nashkan.net
-us-kan-w-p-1.nashkan.net
 us-nyc-w-p-1.nashkan.net
+us.dns.cooldns.one
 us01.dns4me.net
 us02.dns4me.net
 v.recipes
-v0dka.ru
 wikimedia-dns.org
 wurzn.hagezi.org
 www.rethinkdns.com
 xn--durhre-yxa.de
+xyz01-srv.unrulycitizen.com
 zdn.ro

@@ -1,13 +1,14 @@
 ! Title: Tracker Domain List
 ! Description: List of domains from tracker URLs.
 ! Source: https://github.com/ngosang/trackerslist
-! Last modified: 2026-11-28 05:51:33
+! Last modified: 2026-12-05 05:37:52
 #
 # Domains of tracker services:
 #
 004430.xyz
 1337.abcvg.info
 admin.52ywp.com
+anime-tracker.aruku.kro.kr
 archive.torrentonline.cc
 bittorrent-tracker.e-n-c-r-y-p-t.net
 evan.im
@@ -50,12 +51,14 @@ tracker.dler.org
 tracker.ducks.party
 tracker.edkj.club
 tracker.evergarden.uk
-tracker.filemail.com
+tracker.farted.net
 tracker.flatuslifir.is
+tracker.fnix.net
 tracker.foreverpirates.co
 tracker.gmi.gd
 tracker.ilibr.org
 tracker.ixuexi.click
+tracker.k.vu
 tracker.mywaifu.best
 tracker.nekomi.cn
 tracker.nyaa.net
@@ -69,10 +72,12 @@ tracker.pmman.tech
 tracker.qu.ax
 tracker.renfei.net
 tracker.skynetcloud.site
+tracker.startwork.cv
 tracker.t-rb.org
+tracker.theoks.net
 tracker.torrent.eu.org
 tracker.torrents.observer
-tracker.waaa.moe
+tracker.tryhackx.org
 tracker.wildkat.net
 tracker.zhuqiy.com
 tracker.zhuqiy.dgj055.icu
