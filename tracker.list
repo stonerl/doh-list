@@ -1,7 +1,7 @@
 ! Title: Tracker Domain List
 ! Description: List of domains from tracker URLs.
 ! Source: https://github.com/ngosang/trackerslist
-! Last modified: 2026-12-05 05:37:52
+! Last modified: 2026-12-06 15:19:06
 #
 # Domains of tracker services:
 #
@@ -12,7 +12,6 @@ anime-tracker.aruku.kro.kr
 archive.torrentonline.cc
 bittorrent-tracker.e-n-c-r-y-p-t.net
 evan.im
-exodus.desync.com
 explodie.org
 ht.therarbg.to
 ipv4announce.sktorrent.eu
@@ -34,7 +33,6 @@ t1.itrus.su
 t2.itrus.su
 tr.highstar.shop
 tr.nyacat.pw
-tr3.ysagin.top
 tr4ck3r.duckdns.org
 track3r.site
 tracker-udp.gbitt.info
@@ -52,9 +50,9 @@ tracker.ducks.party
 tracker.edkj.club
 tracker.evergarden.uk
 tracker.farted.net
-tracker.flatuslifir.is
-tracker.fnix.net
+tracker.filemail.com
 tracker.foreverpirates.co
+tracker.gcrenwp.top
 tracker.gmi.gd
 tracker.ilibr.org
 tracker.ixuexi.click
@@ -74,7 +72,6 @@ tracker.renfei.net
 tracker.skynetcloud.site
 tracker.startwork.cv
 tracker.t-rb.org
-tracker.theoks.net
 tracker.torrent.eu.org
 tracker.torrents.observer
 tracker.tryhackx.org
