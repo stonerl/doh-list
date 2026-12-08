@@ -8,14 +8,16 @@ FULL_URLS_FILE=""
 
 # Check if the file exists and is readable
 if [ -r "$FILE" ]; then
-	# Extract full URLs from the "Base URL" column of the table in the markdown file
+	# Extract full URLs from the "DOH URL" column of the table in the markdown file
+	# Stop at the wiki's maintained end-of-table marker so later tables
+	# (DoH Software, DoH Tools) are never parsed; skip markdown links in cells.
 	FULL_URLS_FILE=$(awk '
 		BEGIN { capture = 0; }
 		/^# Publicly available servers/ { capture = 1; }
-		/^# Private DNS Server with DoH setup examples/ { capture = 0; exit; }
+		/<!-- end of table -->/ { capture = 0; exit; }
 		capture && /^\|/ {
 			split($0, columns, "|");
-			print columns[3];
+			if (columns[3] !~ /\]\(/) print columns[3];
 		}
 	' "$FILE" | grep -oP 'https://[a-zA-Z0-9./?=_%:-]+')
 else
