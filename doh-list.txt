@@ -240,7 +240,6 @@ https://freedns.controld.com/x-oisd-basic
 https://freedns.controld.com/x-stevenblack
 https://freedom.mydns.network/dns-query
 https://gb-lon-w-p-2.nashkan.net/dns-query
-https://github.com/Ch4t4r
 https://hard.dnsforge.de/dns-query
 https://helios.plan9-dns.com/dns-query
 https://ibksturm.synology.me/dns-query
