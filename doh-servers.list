@@ -3,7 +3,7 @@
 ! Homepage: https://github.com/stonerl/doh-list
 ! License: https://github.com/stonerl/doh-list/blob/master/LICENSE
 ! Forked from: https://github.com/MohamedElashri/doh-list
-! Last modified: 2026-12-06 15:19:06
+! Last modified: 2026-12-08 14:59:25
 #
 # Domains of DoH services:
 #
@@ -26,7 +26,6 @@ agh.dshubham.xyz
 antivirus.bebasid.com
 anycast.dns.nextdns.io
 anycast.uncensoreddns.org
-au-syd-w-f-1.nashkan.net
 au01.dns4me.net
 basic.rethinkdns.com
 bazooki-infra.dev
@@ -183,7 +182,6 @@ doh.li
 doh.libredns.gr
 doh.lv
 doh.mmmalia.com
-doh.niyawe.de
 doh.nl.ahadns.net
 doh.onedns.net
 doh.opendns.com
@@ -195,7 +193,6 @@ doh.tiarap.org
 doh.umbrella.com
 doth.huque.com
 dukun.de
-dyne.org
 family.adguard-dns.com
 family.canadianshield.cira.ca
 family.cloudflare-dns.com
@@ -212,7 +209,6 @@ helios.plan9-dns.com
 ibksturm.synology.me
 ibuki.cgnat.net
 ie01.dns4me.net
-imaal.byu.edu
 internetsehat.bebasid.com
 japan.dnsovertor.cc
 jp.tiar.app
@@ -245,7 +241,6 @@ public.ns.nwps.fi
 regiopolis.cloud
 resolver.dnsprivacy.org.uk
 resolver.sunet.se
-rethinkdns.com
 rfree1.blue-shield.at
 rfree2.blue-shield.at
 ric.openbld.net
@@ -267,7 +262,6 @@ tiger.dns.qwer.pw
 uk01.dns4me.net
 unfiltered.adguard-dns.com
 unfiltered.joindns4.eu
-us-chi-w-p-1.nashkan.net
 us-nyc-w-p-1.nashkan.net
 us.dns.cooldns.one
 us01.dns4me.net
