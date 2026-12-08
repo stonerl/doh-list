@@ -3,7 +3,7 @@
 ! Homepage: https://github.com/stonerl/doh-list
 ! License: https://github.com/stonerl/doh-list/blob/master/LICENSE
 ! Forked from: https://github.com/MohamedElashri/doh-list
-! Last modified: 2026-12-06 15:19:06
+! Last modified: 2026-12-08 14:44:02
 #
 # Full URLs of DoH services:
 #
@@ -27,7 +27,6 @@ https://antivirus.bebasid.com/dns-query
 https://anycast.dns.nextdns.io
 https://anycast.dns.nextdns.io/dns-query
 https://anycast.uncensoreddns.org/dns-query
-https://au-syd-w-f-1.nashkan.net/dns-query
 https://au01.dns4me.net
 https://basic.rethinkdns.com/
 https://bazooki-infra.dev/dns-query
@@ -196,7 +195,6 @@ https://doh.libredns.gr/dns-query
 https://doh.libredns.gr/noads
 https://doh.lv/dns-query
 https://doh.mmmalia.com/dns-query
-https://doh.niyawe.de/dns-query
 https://doh.nl.ahadns.net/dns-query
 https://doh.onedns.net/dns-query
 https://doh.opendns.com/dns-query
@@ -240,6 +238,7 @@ https://freedns.controld.com/x-oisd-basic
 https://freedns.controld.com/x-stevenblack
 https://freedom.mydns.network/dns-query
 https://gb-lon-w-p-2.nashkan.net/dns-query
+https://github.com/Ch4t4r
 https://hard.dnsforge.de/dns-query
 https://helios.plan9-dns.com/dns-query
 https://ibksturm.synology.me/dns-query
@@ -303,7 +302,6 @@ https://tiger.dns.qwer.pw/dns-query
 https://uk01.dns4me.net
 https://unfiltered.adguard-dns.com/dns-query
 https://unfiltered.joindns4.eu/dns-query
-https://us-chi-w-p-1.nashkan.net/dns-query
 https://us-nyc-w-p-1.nashkan.net/dns-query
 https://us.dns.cooldns.one/dns-query
 https://us01.dns4me.net
