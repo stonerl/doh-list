@@ -3,7 +3,7 @@
 ! Homepage: https://github.com/stonerl/doh-list
 ! License: https://github.com/stonerl/doh-list/blob/master/LICENSE
 ! Forked from: https://github.com/MohamedElashri/doh-list
-! Last modified: 2026-12-08 14:59:25
+! Last modified: 2026-12-12 13:17:22
 #
 # Full URLs of DoH services:
 #
@@ -291,7 +291,7 @@ https://security.cloudflare-dns.com/dns-query
 https://seoul.dnsovertor.cc/dns-query
 https://sg-w-p-1.nashkan.net/dns-query
 https://sg01.dns4me.net
-https://sky.rethinkdns.com/1:IAAgAA==
+https://sky.rethinkdns.com/1:iaagaa==
 https://sky.rethinkdns.com/dns-query
 https://sm2.doh.pub/dns-query
 https://tiger.dns.qwer.pw/dns-query
