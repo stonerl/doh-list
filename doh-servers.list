@@ -3,7 +3,7 @@
 ! Homepage: https://github.com/stonerl/doh-list
 ! License: https://github.com/stonerl/doh-list/blob/master/LICENSE
 ! Forked from: https://github.com/MohamedElashri/doh-list
-! Last modified: 2026-12-19 03:29:49
+! Last modified: 2026-12-26 04:08:44
 #
 # Domains of DoH services:
 #
@@ -614,7 +614,6 @@ dns.pine-home.de
 dns.pleymor.com
 dns.polatarasan.com.tr
 dns.porteii.com
-dns.practicallyunhackable.com
 dns.prajwolbikramadhikari.com.np
 dns.privateservices.pro
 dns.prosto-helper.ru

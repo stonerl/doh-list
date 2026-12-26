@@ -3,7 +3,7 @@
 ! Homepage: https://github.com/stonerl/doh-list
 ! License: https://github.com/stonerl/doh-list/blob/master/LICENSE
 ! Forked from: https://github.com/MohamedElashri/doh-list
-! Last modified: 2026-12-19 03:29:49
+! Last modified: 2026-12-26 04:08:44
 #
 # Full URLs of DoH services:
 #
@@ -623,7 +623,6 @@ https://dns.pine-home.de/dns-query
 https://dns.pleymor.com/dns-query
 https://dns.polatarasan.com.tr/dns-query
 https://dns.porteii.com/dns-query
-https://dns.practicallyunhackable.com/dns-query
 https://dns.prajwolbikramadhikari.com.np/dns-query
 https://dns.privateservices.pro/dns-query
 https://dns.prosto-helper.ru/dns-query
